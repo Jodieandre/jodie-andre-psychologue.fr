@@ -27,7 +27,7 @@
    
 ## Formations EMDR
 
-- Praticienne EMDR Europe
+- Praticienne EMDR France/Europe
 
 ## Autres formations
 
