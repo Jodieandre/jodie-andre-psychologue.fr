@@ -25,9 +25,9 @@
 
 - Débuter la pratique de l'ACT - _Flexibilité Psychologique_ (2026)
    
-## Formation EMDR
+## Formations EMDR
 
-- Formation à l’EMDR – en 2 niveaux à l’_Institut français d’EMDR_
+- Praticienne EMDR Europe
 
 ## Autres formations
 
